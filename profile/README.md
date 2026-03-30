@@ -4,13 +4,13 @@ Welcome to the official ONLYOFFICE GitHub repository! We’re here to make your 
 
 ## ⚖️ **Legal note**
 
-*The [“Euro-Office” initiative](https://github.com/Euro-Office) constitutes a fork of ONLYOFFICE software based on its code.
+*The [“Euro-Office” initiative](https://github.com/Euro-Office) constitutes a fork of ONLYOFFICE software based on its code.*
 
-According to publicly available materials, including the above, certain ONLYOFFICE licensing terms appear to have been altered or removed.
+*According to publicly available materials, including the above, certain ONLYOFFICE licensing terms appear to have been altered or removed.*
 
-This constitutes a breach of the applicable license.
+*This constitutes a breach of the applicable license.*
 
-Accordingly, we state the following.*
+*Accordingly, we state the following.*
 
 Since 2016, ONLYOFFICE has distributed its software under the terms of the GNU Affero General Public License v3 (AGPLv3), a widely recognized copyleft model designed to ensure a balance between openness of the code and protection of the rights of the copyright holder.
 
