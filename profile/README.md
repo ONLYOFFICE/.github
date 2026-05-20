@@ -20,7 +20,7 @@ Pursuant to Section 7 of AGPLv3, the copyright holder is expressly entitled to i
 - the obligation to retain the original product logo (Section 7(b));
 - the denial of any rights to use the copyright holder’s trademarks (Section 7(e)).
 
-*Such additions to the License were implemented on May 25, 2021, and can be found at line 655 of the [License](https://github.com/ONLYOFFICE/DocumentServer/blob/master/LICENSE.txt#L655).*
+*Such additions to the License were implemented on May 25, 2021, and can be found at line 655 of the [License](https://github.com/ONLYOFFICE/DocumentServer/blob/e2976d77ad69ed6b94fa682da181957fb614be11/LICENSE.txt#L655).*
 
 AGPLv3 expressly permits the inclusion of such additional conditions, which, upon distribution of the software, apply together with the core license terms as a single, indivisible, and enforceable legal framework.
 
