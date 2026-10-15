@@ -2,48 +2,6 @@
 
 Welcome to the official ONLYOFFICE GitHub repository! We’re here to make your document editing and collaboration experience seamless, secure, and powerful. Whether you’re a developer, business owner, or an enthusiast, ONLYOFFICE offers tools to fit all your needs.
 
-## ⚖️ **Legal note**
-
-*The [“Euro-Office” initiative](https://github.com/Euro-Office) constitutes a fork of ONLYOFFICE software based on its code.*
-
-*According to publicly available materials, including the above, certain ONLYOFFICE licensing terms appear to have been altered or removed.*
-
-*This constitutes a breach of the applicable license.*
-
-*Accordingly, we state the following.*
-
-Since 2016, ONLYOFFICE has distributed its software under the terms of the GNU Affero General Public License v3 (AGPLv3), a widely recognized copyleft model designed to ensure a balance between openness of the code and protection of the rights of the copyright holder.
-
-Essentially, AGPLv3 requires that the same license be preserved upon distribution, that the source code be disclosed - including where the software is provided as a service (SaaS) - and that copyright notices and license attributions be retained.
-
-Pursuant to Section 7 of AGPLv3, the copyright holder is expressly entitled to impose additional conditions. In the case of ONLYOFFICE, such conditions include, in particular:
-- the obligation to retain the original product logo (Section 7(b));
-- the denial of any rights to use the copyright holder’s trademarks (Section 7(e)).
-
-*Such additions to the License were implemented on May 25, 2021, and can be found at line 655 of the [License](https://github.com/ONLYOFFICE/DocumentServer/blob/e2976d77ad69ed6b94fa682da181957fb614be11/LICENSE.txt#L655).*
-
-AGPLv3 expressly permits the inclusion of such additional conditions, which, upon distribution of the software, apply together with the core license terms as a single, indivisible, and enforceable legal framework.
-
-Accordingly, access to and use of the code is strictly conditional upon full compliance with all applicable terms - both standard and additional.
-
-
-***Any argument that a modified or derivative version of the software may be distributed under a “pure” AGPLv3 license, excluding the additional conditions imposed pursuant to Section 7, is legally unfounded.***
-
-***The right to create and distribute derivative works arises solely from the license grant. Such grant is conditional and indivisible. Accordingly, any derivative work based on the original ONLYOFFICE code may be created and distributed only in compliance with all applicable license terms, including the additional conditions.***
-
-***<u>The creation of a derivative work does not give rise to an independent licensing regime free from the conditions under which the original code was obtained.</u>***
-
-
-***In other words, AGPLv3 does not permit selective application: a recipient either accepts AGPLv3 in its entirety, including all additional conditions, or acquires no rights to use the software.***
-
-***Any removal, disregard, or unilateral “exclusion” of conditions imposed under Section 7 constitutes use beyond the scope of the granted license and therefore a breach.***
-
-Under Section 8 of AGPLv3, any breach of the license terms results in the automatic termination of the rights granted thereunder.
-
-In the absence of a valid license, any further use of the software is unauthorized and, as such, constitutes an infringement of the copyright holder’s exclusive rights. 
-
-**Characterizing such additional conditions as “unenforceable” or “non-obligatory” does not alter their legal nature.** These conditions form part of the license grant itself, and compliance with them is a condition for obtaining and maintaining the rights under AGPLv3. Their validity is not subject to unilateral assessment by a recipient of the code.
-
 ## 🌟 **What is ONLYOFFICE?**
 
 ONLYOFFICE is an open-source office suite that lets you **view, edit, and collaborate** on documents, spreadsheets, presentations, PDFs, and much more. Available for **web, desktop, and mobile**, it ensures you stay productive anywhere!
@@ -70,7 +28,7 @@ Learn more 👉 [Discover ONLYOFFICE](https://www.onlyoffice.com?utm_source=gith
 
 ONLYOFFICE fits right into your favorite platforms:
 
-* **[ONLYOFFICE DocSpace](https://www.onlyoffice.com/docspace?utm_source=github&utm_medium=cpc&utm_campaign=MainPage):** Use the editors inside a secure room-based DMS.
+* **[ONLYOFFICE Apps](https://www.onlyoffice.com/rooms?utm_source=github&utm_medium=cpc&utm_campaign=MainPage):** Extend the editors with modular apps you can mix and match: AI agents, Forms, Rooms, and Files.
 * **Connectors:** Use ONLYOFFICE with WordPress, Moodle, Odoo, and more.
 * **Open [API](https://api.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage) and WOPI:** Easily embed ONLYOFFICE into your own apps.
 
@@ -80,13 +38,27 @@ ONLYOFFICE fits right into your favorite platforms:
 
 We prioritize your privacy and security:
 
+* Full control over your data: deploy on your own servers and keep documents within your infrastructure
 * Open-source transparency
 * End-to-end encryption
 * Advanced document permissions
 
+### 🛡 Security fixes in ONLYOFFICE Docs 10.0
+
+Version 10.0 closes **43 security issues**. Highlights:
+
+* **XSS protection:** fixed cross-site scripting in DOCX hyperlinks, the AI assistant name field, the spreadsheet function arguments window, font and style names in the Review panel, the HTML plugin paste flow, and a reflected XSS on the `/baseurl` page.
+* **Safer document conversion:** fixed buffer overflows, out-of-bounds reads and writes, and a double free when processing DOC, DOCX, XLS, PPT, PDF, XPS, EMF+ and WMF files, preventing crashes and memory disclosure.
+* **Macro and PDF sandboxing:** closed macro sandbox bypasses (including access to cookies) and blocked execution of embedded JavaScript and malicious file actions in PDF documents.
+* **File system protection:** fixed path traversal, arbitrary file write during archive extraction, local file read during EPUB conversion, OS file access via the Document Builder API, unsafe `runtime.json` handling, and privilege escalation via the `documentserver-flush-cache` script.
+* **Authentication and WOPI:** fixed an SSRF in WOPI endpoints, co-editing session hijacking, improper token issuing and reuse for the Document Builder API, an authorization bypass when printing PDF, and authentication of tenants without a configured secret in multitenant mode.
+* **Dependencies:** patched CVE-2022-3602, CVE-2022-3786 (OpenSSL) and CVE-2022-23308, plus other vulnerabilities in the Docker image.
+
+📋 [Full list of security fixes in the changelog](https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md#security)
+
 👉 [Learn about security](https://www.onlyoffice.com/security?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
 
-## 🤖 **Powered by AI**
+## 🤖 **AI capabilities**
 
 Connect any AI model, including local ones, right to the editors to boost productivity.
 
@@ -105,7 +77,7 @@ Connect any AI model, including local ones, right to the editors to boost produc
 
 * The Inline AI agent appears as a floating panel inside online editors for in-context commands.
 * Desktop AI agents allow automating local document editing tasks, offering optional MCP integration.
-* AI agents also bring intelligence to ONLYOFFICE DocSpace, helping teams streamline workflows, stay organized, and get more done with less effort.
+* AI chat is available across all ONLYOFFICE Apps, making it faster to work with rooms, files, and forms.
 
 👉 [Learn about AI tools](https://www.onlyoffice.com/ai-assistants?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
 
@@ -113,9 +85,9 @@ Connect any AI model, including local ones, right to the editors to boost produc
 
 Start using ONLYOFFICE now, your way:
 
-1. **ONLYOFFICE DocSpace:** Create secure rooms for different goals. 👉 [Start for free](https://www.onlyoffice.com/docspace-registration?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-2. **Self-hosted (Enterprise):** Deploy Docs or DocSpace on your private server. 👉 [Download now](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-3. **Self-hosted (Developer):** Deploy the developer builds of Docs or DocSpace. 👉 [Download now](https://www.onlyoffice.com/download-developer?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+1. **ONLYOFFICE Apps (cloud):** Combine AI agents, Forms, Rooms, and Files to fit the way you work. 👉 [Start for free](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+2. **Self-hosted (Enterprise):** Deploy Docs and Apps on your private server. 👉 [Download now](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+3. **Self-hosted (Developer):** Deploy the developer builds of Docs and Apps. 👉 [Download now](https://www.onlyoffice.com/download-developer?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
 4. **Desktop:** Work offline with FREE apps. 👉 [Get desktop apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
 5. **Mobile:** Edit documents on the go. 👉 [Download mobile apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage#mobile)
 
@@ -132,7 +104,7 @@ Want to help make ONLYOFFICE even better? Here’s how you can contribute:
 
 ## 📄 **License**
 
-ONLYOFFICE is distributed under the **AGPL v3.0 license**, ensuring its transparency and commitment to the open-source community. 🌐
+ONLYOFFICE is distributed under the **AGPL v3.0 license** with additional terms pursuant to Section 7, including the obligation to retain the original product logo and the denial of rights to use ONLYOFFICE trademarks. These terms apply to all copies and derivative works. See [LICENSE.txt](https://github.com/ONLYOFFICE/DocumentServer/blob/master/LICENSE.txt) for full details.
 
 ## 📞 **Stay in touch**
 
