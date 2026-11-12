@@ -1,118 +1,123 @@
 # 📝 **ONLYOFFICE**
 
-Welcome to the official ONLYOFFICE GitHub repository! We’re here to make your document editing and collaboration experience seamless, secure, and powerful. Whether you’re a developer, business owner, or an enthusiast, ONLYOFFICE offers tools to fit all your needs.
+Welcome to the official ONLYOFFICE GitHub! ONLYOFFICE is an open-source office suite for **viewing, editing, and collaborating** on documents, spreadsheets, presentations, forms, and PDFs — on the **web, desktop, and mobile**.
 
-## 🌟 **What is ONLYOFFICE?**
+**🚀 [Create a free cloud account](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=hero)** · **💻 [Get free desktop apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=hero)** · **🖥 [Download for your server](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=hero)**
 
-ONLYOFFICE is an open-source office suite that lets you **view, edit, and collaborate** on documents, spreadsheets, presentations, PDFs, and much more. Available for **web, desktop, and mobile**, it ensures you stay productive anywhere!
-
-Learn more 👉 [Discover ONLYOFFICE](https://www.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-
-<!-- Image section -->
-<picture>
-  <source srcset="screenshots/feature@2x.png 2x, screenshots/feature@1x.png 1x" />
-  <img src="screenshots/feature@1x.png" alt="ONLYOFFICE Feature Preview" />
-</picture>
+![ONLYOFFICE Feature Preview](https://github.com/ONLYOFFICE/.github/raw/master/profile/screenshots/feature@1x.png)
 
 ## ✨ **Key features**
 
-* **Support for popular formats:** Work with DOCX, XLSX, PPTX, PDF, ODT, ODS, ODP, TXT, RTF, HTML, EPUB, CSV, etc.
-* **Collaborative editing:** Edit documents in real-time with co-workers. Use character- or paragraph-level editing modes.
-* **AI-powered assistants:** Generate text, rewrite content, translate documents, and more using AI.
-* **Robust security:** End-to-end encryption, GDPR compliance, and advanced sharing features to keep your data safe.
-* **Multi-platform:** Use it on the web, desktop (Windows, macOS, Linux), or mobile (iOS, Android).
+- **Support for popular formats:** Work with DOCX, XLSX, PPTX, PDF, ODT, ODS, ODP, TXT, RTF, HTML, EPUB, CSV, OFD, and more.
+- **Real-time collaboration:** Co-edit with your team, follow a co-author’s cursor, comment, and track changes.
+- **Powerful PDF Editor:** Edit text, annotate, sign, fill forms, and redact.
+- **AI tools:** Summarize, rewrite, translate, generate formulas, build outlines, and more, using the AI model of your choice.
+- **Robust security:** Encryption, GDPR compliance, granular access rights, and regular security updates.
+- **Multi-platform:** Web, desktop (Windows, macOS, Linux), and mobile (iOS, Android).
 
-👉 [Explore all features](https://www.onlyoffice.com/docs?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+👉 [Explore all features](https://www.onlyoffice.com/docs?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=features)
 
-## 🛠 **Seamless integration**
+## 🤖 **AI that understands your documents**
 
-ONLYOFFICE fits right into your favorite platforms:
+AI in ONLYOFFICE works with the context of each file, so suggestions stay relevant.
 
-* **[ONLYOFFICE Apps](https://www.onlyoffice.com/rooms?utm_source=github&utm_medium=cpc&utm_campaign=MainPage):** Extend the editors with modular apps you can mix and match: AI agents, Forms, Rooms, and Files.
-* **Connectors:** Use ONLYOFFICE with WordPress, Moodle, Odoo, and more.
-* **Open [API](https://api.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage) and WOPI:** Easily embed ONLYOFFICE into your own apps.
+- **Documents:** summarize, rewrite, translate, proofread, build a table of contents, and auto-format.
+- **Spreadsheets:** generate and explain formulas, analyze data, build forecasts and pivot tables, clean up data.
+- **Presentations:** create outlines, write bullet points, generate speaker notes.
+- **PDFs:** ask questions about a document, summarize it, draft emails from it, and redact sensitive data.
+- **Your way:** quick AI actions, always-on AI assistants, and saved prompts. AI agents with MCP server support help automate workspace tasks.
 
-👉 [Check out integrations](https://www.onlyoffice.com/all-connectors?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+**Choose your model:** in the cloud, enable the ONLYOFFICE AI service in a few clicks; on your own server, connect any AI model, including local ones. In the open-source versions, AI tools are installed separately.
+
+👉 [Learn about AI tools](https://www.onlyoffice.com/ai-assistants?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=ai)
+
+## 🧩 **ONLYOFFICE Apps**
+
+Turn on only what you need, and use them together with the editors:
+
+- **[AI agents](https://www.onlyoffice.com/ai-assistants?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=apps):** custom agents with a personal knowledge base and intelligent search.
+- **[Rooms](https://www.onlyoffice.com/rooms?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=apps):** collaboration, public, virtual data, and custom rooms.
+- **[Files](https://www.onlyoffice.com/files?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=apps):** store, search, tag, and control access to all your documents.
+- **[Forms](https://www.onlyoffice.com/forms?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=apps):** collect responses and let AI analyze the results.
+
+👉 [Try Apps free in the cloud](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=apps)
+
+## 🛠 **For developers and integrators**
+
+- **Docs Connect:** cloud-hosted ONLYOFFICE editors you can embed into your platform, with hosting and updates handled for you. Free 30-day trial, no credit card required. 👉 [Learn more](https://www.onlyoffice.com/blog/2026/10/onlyoffice-docs-connect?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=developers)
+- **50+ ready-made connectors:** Odoo, Confluence, Moodle, ownCloud, WordPress, and more. 👉 [See all connectors](https://www.onlyoffice.com/all-connectors?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=developers)
+- **APIs and WOPI:** embed the editors into your own app, or use the [Automation API](https://www.onlyoffice.com/automation-api?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=developers) to work with document content from outside the editors. 👉 [Developer documentation](https://api.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=developers)
 
 ## 🔐 **Security done right**
 
-We prioritize your privacy and security:
+- Open-source transparency
+- Encryption and advanced document permissions
+- Regular security updates for the online, desktop, and mobile editors
+- Public changelogs, so you can see exactly what was fixed in every version: [Docs changelog](https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md#security) · [Desktop changelog](https://github.com/ONLYOFFICE/DesktopEditors/blob/master/CHANGELOG.md#security)
 
-* Full control over your data: deploy on your own servers and keep documents within your infrastructure
-* Open-source transparency
-* End-to-end encryption
-* Advanced document permissions
+🔎 **Found a vulnerability?** Please report it responsibly to [security@onlyoffice.com](mailto:security@onlyoffice.com).
 
-### 🛡 Security fixes in ONLYOFFICE Docs 10.0
+👉 [Learn about security in ONLYOFFICE](https://www.onlyoffice.com/security?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=security)
 
-Version 10.0 closes **43 security issues**. Highlights:
+## 🆕 **Latest update: ONLYOFFICE 10.0**
 
-* **XSS protection:** fixed cross-site scripting in DOCX hyperlinks, the AI assistant name field, the spreadsheet function arguments window, font and style names in the Review panel, the HTML plugin paste flow, and a reflected XSS on the `/baseurl` page.
-* **Safer document conversion:** fixed buffer overflows, out-of-bounds reads and writes, and a double free when processing DOC, DOCX, XLS, PPT, PDF, XPS, EMF+ and WMF files, preventing crashes and memory disclosure.
-* **Macro and PDF sandboxing:** closed macro sandbox bypasses (including access to cookies) and blocked execution of embedded JavaScript and malicious file actions in PDF documents.
-* **File system protection:** fixed path traversal, arbitrary file write during archive extraction, local file read during EPUB conversion, OS file access via the Document Builder API, unsafe `runtime.json` handling, and privilege escalation via the `documentserver-flush-cache` script.
-* **Authentication and WOPI:** fixed an SSRF in WOPI endpoints, co-editing session hijacking, improper token issuing and reuse for the Document Builder API, an authorization bypass when printing PDF, and authentication of tenants without a configured secret in multitenant mode.
-* **Dependencies:** patched CVE-2022-3602, CVE-2022-3786 (OpenSSL) and CVE-2022-23308, plus other vulnerabilities in the Docker image.
+### What’s new
 
-📋 [Full list of security fixes in the changelog](https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md#security)
+- **AI tools in every editor:** context-aware AI for documents, spreadsheets, presentations, and PDFs, all in one AI Tools tab. AI is now also available in the desktop and mobile apps.
+- **Modular apps:** DocSpace is now a set of apps you can mix and match: **AI agents, Forms, Rooms, and Files**. Using DocSpace? Your account moves to the new Apps structure automatically.
+- **Docs Connect:** cloud-hosted editors, maintained by ONLYOFFICE, ready to embed into your platform.
+- **Smarter PDF Editor:** automatic table recognition, metadata removal, reusable signatures.
+- **Faster spreadsheets** and new presentation views, print options, and export to GIF or video.
+- **Formats:** open and convert OFD files, and save spreadsheets as XLS.
+- **Community plugins:** Antidote, Curly, Chinese Converter, and the Salesforce plugin.
+- **About 50 new features, 1,000+ bug fixes, and 40+ security fixes.**
 
-👉 [Learn about security](https://www.onlyoffice.com/security?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+👉 [See everything new in 10.0](https://www.onlyoffice.com/blog/2026/10/onlyoffice-docs-10?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=whats_new) · [ONLYOFFICE 10.0 for developers](https://www.onlyoffice.com/blog/2026/10/onlyoffice-10-developers?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=developers)
 
-## 🤖 **AI capabilities**
+### 🛡 40+ security fixes
 
-Connect any AI model, including local ones, right to the editors to boost productivity.
+Version 10.0 closes more than 40 vulnerabilities in the online and desktop editors, covering document conversion, PDF handling, macros, integrations, and server configuration. Highlights:
 
-**Work faster on your documents with AI-powered assistants**
+- **Safer PDFs:** embedded JavaScript and malicious scripts in PDF file actions no longer run, and an authorization bypass when printing PDFs is fixed.
+- **Macros stay sandboxed:** two sandbox bypasses are closed, including one that exposed browser cookies.
+- **Hardened integrations:** fixes for SSRF in WOPI and AI proxy endpoints, co-editing session hijacking via WOPI, and unauthorized Document Builder access.
+- **Robust conversion:** memory-safety fixes for DOC, XLS, PPT, XPS, EMF+, and WMF processing, plus path traversal and arbitrary file write fixes.
+- **XSS fixes** across the editors, including the AI() function, AI assistant settings, hyperlinks in DOCX, and the Review panel.
+- **Docker image:** updated components, including OpenSSL fixes for CVE-2022-3602 and CVE-2022-3786.
 
-* Generate texts, images, and code
-* Rewrite or simplify content
-* Translate into multiple languages
-* Make use of OCR
-* Extract text from scanned PDFs
-* Calculate with AI in sheets
-* Create new macros and convert VBA macros
-* And more
-
-**Work smarter with AI agents**
-
-* The Inline AI agent appears as a floating panel inside online editors for in-context commands.
-* Desktop AI agents allow automating local document editing tasks, offering optional MCP integration.
-* AI chat is available across all ONLYOFFICE Apps, making it faster to work with rooms, files, and forms.
-
-👉 [Learn about AI tools](https://www.onlyoffice.com/ai-assistants?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
+👉 [Read the full security overview](https://www.onlyoffice.com/blog/2026/10/security-fixes-onlyoffice-10?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=security)
 
 ## 🚀 **Get started**
 
-Start using ONLYOFFICE now, your way:
-
-1. **ONLYOFFICE Apps (cloud):** Combine AI agents, Forms, Rooms, and Files to fit the way you work. 👉 [Start for free](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-2. **Self-hosted (Enterprise):** Deploy Docs and Apps on your private server. 👉 [Download now](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-3. **Self-hosted (Developer):** Deploy the developer builds of Docs and Apps. 👉 [Download now](https://www.onlyoffice.com/download-developer?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-4. **Desktop:** Work offline with FREE apps. 👉 [Get desktop apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-5. **Mobile:** Edit documents on the go. 👉 [Download mobile apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage#mobile)
+1. **Cloud:** Docs and all Apps, ready to use right away. 👉 [Create a free account](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=get_started)
+2. **Self-hosted (Enterprise):** Deploy Docs and Apps on your own server. 👉 [Download now](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=get_started#for-enterprises)
+3. **Self-hosted (Developer):** Deploy the developer builds. 👉 [Download now](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=get_started#for-developers)
+4. **Docs Connect:** Embed cloud-hosted editors into your platform. 👉 [Start a free trial](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=get_started)
+5. **Desktop:** Work offline with FREE apps. 👉 [Get desktop apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=get_started)
+6. **Mobile:** Edit on the go. 👉 [Download mobile apps](https://www.onlyoffice.com/download-desktop?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=get_started#mobile)
 
 ## 💡 **Contributors welcome!**
 
 Want to help make ONLYOFFICE even better? Here’s how you can contribute:
 
-* Create your own macros, plugins, and connectors
-* Submit bug reports and feature requests
-* Fork the repo and share your improvements
-* Translate, write documentation or suggest ideas
+- Create your own macros, plugins, and connectors
+- Submit bug reports and feature requests
+- Fork the repo and share your improvements
+- Translate, write documentation, or suggest ideas on the [community forum](https://community.onlyoffice.com/c/suggestions/40)
 
-🤝 **[Start contributing](https://www.onlyoffice.com/contribute?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)**
+🤝 **[Start contributing](https://www.onlyoffice.com/contribute?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=contribute)**
 
 ## 📄 **License**
 
-ONLYOFFICE is distributed under the **AGPL v3.0 license** with additional terms pursuant to Section 7, including the obligation to retain the original product logo and the denial of rights to use ONLYOFFICE trademarks. These terms apply to all copies and derivative works. See [LICENSE.txt](https://github.com/ONLYOFFICE/DocumentServer/blob/master/LICENSE.txt) for full details.
+ONLYOFFICE is distributed under the **AGPL v3.0 license** with additional terms pursuant to Section 7, including the obligation to retain the original product logo and the denial of rights to use ONLYOFFICE trademarks. These terms apply to all copies and derivative works. See the [LICENSE file](https://github.com/ONLYOFFICE/DocumentServer/blob/master/LICENSE) for full details.
 
 ## 📞 **Stay in touch**
 
-* 🌍 Official website: [onlyoffice.com](https://www.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-* 📰 Blog for the latest updates and tips: [ONLYOFFICE Blog](https://www.onlyoffice.com/blog?utm_source=github&utm_medium=cpc&utm_campaign=MainPage)
-* 🧑‍💻 ONLYOFFICE API: [Check out developer documentation](https://api.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage) 
-* 🛠 Community forum: [ONLYOFFICE Forum](https://community.onlyoffice.com/)
-* 🚀 Our Discord community for connecting with fellow developers: [ONLYOFFICE on Discord](https://discord.gg/Hcgtf5n4uF)
-* 💬 Social media channels: [X](https://x.com/only_office), [Fosstodon](https://fosstodon.org/@ONLYOFFICE), [Reddit](https://www.reddit.com/r/OnlyOffice/), [LinkedIn](https://www.linkedin.com/company/ascensio-system-sia/), [Facebook](https://www.facebook.com/ONLYOFFICE-833032526736775), [Instagram](https://www.instagram.com/the_onlyoffice/), [YouTube](https://www.youtube.com/user/onlyofficeTV)
+- 🌍 Official website: [onlyoffice.com](https://www.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=footer)
+- 📰 Blog for the latest updates and tips: [ONLYOFFICE Blog](https://www.onlyoffice.com/blog?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=footer)
+- 🧑‍💻 ONLYOFFICE API: [Developer documentation](https://api.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=footer)
+- 🛠 Ask questions and share ideas: [ONLYOFFICE Community](https://community.onlyoffice.com/)
+- 🚀 Chat with fellow developers: [ONLYOFFICE on Discord](https://discord.gg/Hcgtf5n4uF)
+- 💬 Social media: [X](https://x.com/ONLY_OFFICE), [Fosstodon](https://fosstodon.org/@ONLYOFFICE), [Reddit](https://www.reddit.com/r/OnlyOffice/), [LinkedIn](https://www.linkedin.com/company/ascensio-system-sia/), [Facebook](https://www.facebook.com/ONLYOFFICE-833032526736775), [Instagram](https://www.instagram.com/the_onlyoffice/), [YouTube](https://www.youtube.com/user/onlyofficeTV), [Telegram](https://t.me/onlyofficeofficial), [Bsky](https://bsky.app/profile/onlyoffice.bsky.social)
 
-Join millions of users worldwide and take your productivity to the next level with ONLYOFFICE. ✨ Let's make document collaboration smarter together! 💪
+**Ready to try ONLYOFFICE?** 👉 [Create your free account](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=footer_cta) ✨
