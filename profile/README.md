@@ -107,10 +107,6 @@ Want to help make ONLYOFFICE even better? Here’s how you can contribute:
 
 🤝 **[Start contributing](https://www.onlyoffice.com/contribute?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=contribute)**
 
-## 📄 **License**
-
-ONLYOFFICE is distributed under the **AGPL v3.0 license** with additional terms pursuant to Section 7, including the obligation to retain the original product logo and the denial of rights to use ONLYOFFICE trademarks. These terms apply to all copies and derivative works. See the [LICENSE file](https://github.com/ONLYOFFICE/DocumentServer/blob/master/LICENSE) for full details.
-
 ## 📞 **Stay in touch**
 
 - 🌍 Official website: [onlyoffice.com](https://www.onlyoffice.com?utm_source=github&utm_medium=cpc&utm_campaign=MainPage&utm_content=footer)
